@@ -1,0 +1,41 @@
+# Smithery — one-click install config for the 0DATA Proof & AI Notary MCP server
+name: 0data-proof
+displayName: 0DATA Proof & AI Notary
+description: Zero-access cryptographic audit logs, Hedera HCS anchoring, and eIDAS qualified timestamping for AI agents.
+version: 0.1.0
+homepage: https://0data.fr/boite-noire-ia.html
+repository: https://github.com/ZERODATALAB/ainotary
+license: MIT
+
+command:
+  type: stdio
+  command: uvx
+  args:
+    - ainotary-mcp
+
+env:
+  ODATA_API_KEY:
+    description: Your 0DATA API key (free discovery key with 100 free seals at 0data.fr/boite-noire-ia.html)
+    required: true
+  ODATA_OPERATOR:
+    description: Operator name identifying your agent in the audit log
+    required: false
+    default: mcp-agent
+  ODATA_API_URL:
+    description: 0DATA API endpoint
+    required: false
+    default: https://api.0data.fr
+
+categories:
+  - Security
+  - Compliance
+  - Audit Logs
+  - Cryptography
+  - Blockchain
+  - AI Governance
+
+tools:
+  - notarize_interaction
+  - verify_proof
+  - verify_audit_chain
+  - generate_certificate

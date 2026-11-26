@@ -10,7 +10,8 @@ readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
 authors = [{ name = "0DATA", email = "lab@0data.fr" }]
-keywords = ["ai", "notary", "audit-log", "proof", "sha256", "hedera", "eidas", "agent", "llm"]
+keywords = ["ai", "notary", "audit-log", "proof", "sha256", "hedera", "eidas", "agent", "llm", "mcp"]
+dependencies = ["mcp>=2.0.0"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
@@ -22,6 +23,9 @@ classifiers = [
 Homepage = "https://0data.fr/boite-noire-ia.html"
 Documentation = "https://0data.fr/boite-noire-ia.html"
 Source = "https://github.com/ZERODATALAB/ainotary"
+
+[project.scripts]
+ainotary-mcp = "ainotary.mcp_server:main"
 
 [tool.setuptools]
 packages = ["ainotary"]
