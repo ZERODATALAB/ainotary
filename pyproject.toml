@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ainotary"
+version = "0.1.0"
+description = "AI Notary 0DATA — cryptographic audit logs for AI agents (hash-only, zéro contenu révélé)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "0DATA", email = "lab@0data.fr" }]
+keywords = ["ai", "notary", "audit-log", "proof", "sha256", "hedera", "eidas", "agent", "llm"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://0data.fr/boite-noire-ia.html"
+Documentation = "https://0data.fr/boite-noire-ia.html"
+Source = "https://github.com/ZERODATALAB/ainotary"
+
+[tool.setuptools]
+packages = ["ainotary"]
